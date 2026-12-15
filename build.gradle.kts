@@ -101,6 +101,7 @@ extra["minBackupVerCode"] = minBackupVerCode
 
 val appPackageName = "org.frknkrc44.hma_oss"
 extra["appPackageName"] = appPackageName
+extra["managerApplicationId"] = "com.vivian8421.fuck"
 
 val localBuild = localProperties.getProperty("localBuild", "false") == "true"
 extra["localBuild"] = localBuild
